@@ -1,0 +1,5 @@
+1. Create Firebase project
+2. Enable Firestore + Auth (Email/Password)
+3. Replace firebaseConfig in app.js & admin.js
+4. Add admin user in Firebase Auth
+5. Deploy all files to GitHub Pages (main branch or gh-pages)

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Skydaddy's Admin</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header"><h1>Skydaddy's Admin Panel</h1></header>
+<main class="container">
+<section id="loginSection">
+<h2>Admin Login</h2>
+<form id="loginForm">
+<input id="adminEmail" type="email" placeholder="Admin Email" required>
+<input id="adminPassword" type="password" placeholder="Password" required>
+<button type="submit">Login</button>
+</form>
+<div id="loginStatus" class="status"></div>
+</section>
+
+<section id="dashboard" style="display:none;">
+<h2>Dashboard</h2>
+<button id="logoutBtn">Logout</button>
+
+<h3>Client Requests</h3>
+<div id="requestsList"></div>
+
+<h3>Live Chat Messages</h3>
+<div id="adminChatList"></div>
+
+<h3>Add Software Product</h3>
+<form id="softwareForm">
+<input id="swName" placeholder="Software Name" required>
+<input id="swDesc" placeholder="Description" required>
+<input id="swLink" placeholder="Download/Link URL" required>
+<button type="submit">Add Product</button>
+</form>
+<div id="softwareStatus" class="status"></div>
+</section>
+</main>
+
+<script type="module" src="admin.js"></script>
+</body>
+</html>

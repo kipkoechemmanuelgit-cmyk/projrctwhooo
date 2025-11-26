@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skydaddy's — Coding the Future</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <h1>Skydaddy's</h1>
+    <p class="tag">Coding the Future — Contact & Client Chat</p>
+  </header>
+
+  <main class="container">
+    <section class="product">
+      <h2>Our Services</h2>
+      <ul>
+        <li>POS Systems</li>
+        <li>School Management</li>
+        <li>E-commerce Sites</li>
+        <li>Booking Apps</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2>Contact / Client Requests</h2>
+      <form id="requestForm">
+        <input id="name" placeholder="Your name" required />
+        <input id="email" placeholder="Your email (optional)" />
+        <textarea id="message" placeholder="Describe your request" required></textarea>
+        <button type="submit">Send Request</button>
+      </form>
+      <div id="requestStatus" class="status"></div>
+    </section>
+
+    <section class="chat">
+      <h2>Live Chat with Skydaddy's</h2>
+      <div id="chatBox" class="chat-box"></div>
+      <form id="chatForm" class="chat-form">
+        <input id="chatInput" placeholder="Type a message..." autocomplete="off" required />
+        <button type="submit">Send</button>
+      </form>
+      <div id="chatStatus" class="status"></div>
+    </section>
+
+    <section class="admin">
+      <h2>Admin Panel</h2>
+      <p>Go to <a href="admin.html">Admin Login</a> to manage requests, chats, and software.</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; Skydaddy's — Coding the Future</small>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
